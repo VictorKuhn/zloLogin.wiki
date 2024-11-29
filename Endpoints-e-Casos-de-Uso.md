@@ -135,19 +135,3 @@ Os endpoints do ZLO Login foram projetados para fornecer funcionalidades de aute
 **Resposta**:
 - **200 OK**: Token JWT gerado com sucesso.
 - **400 Bad Request**: Dados inválidos.
-
----
-
-## Casos de Uso Principais
-
-1. **Registro de Usuário**:
-   - Cenário: Um administrador deseja cadastrar novos cuidadores na plataforma.
-   - Fluxo: O administrador faz a solicitação via endpoint `POST /auth/register`, recebendo uma confirmação da criação.
-
-2. **Autenticação e Controle de Acesso**:
-   - Cenário: Um cuidador faz login para acessar funcionalidades específicas.
-   - Fluxo: O cuidador envia uma requisição ao endpoint `POST /auth/login` e utiliza o token JWT para acessar seu dashboard no `GET /api/cuidadores/dashboard`.
-
-3. **Recuperação de Senha**:
-   - Cenário: Um responsável esqueceu a senha e deseja recuperá-la.
-   - Fluxo: O responsável usa o endpoint `POST /auth/forgot-password`, redefinindo a senha através do link enviado por e-mail.

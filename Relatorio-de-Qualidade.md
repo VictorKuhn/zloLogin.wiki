@@ -108,19 +108,25 @@ void shouldRegisterUserSuccessfully() {
 ## Evidências
 
 1. **Capturas de Tela do SonarQube**:
+
    - Visão geral da confiabilidade:
+
 ![image](https://github.com/user-attachments/assets/6b296e6a-2bed-4afc-863b-f2831475b116)
 
    - Visão geral de segurança:
+
 ![image](https://github.com/user-attachments/assets/6c93b014-4724-492e-a093-1aec5e4247d5)
 
    - Visão geral da manutenibilidade
+
 ![image](https://github.com/user-attachments/assets/a492da8b-814b-4852-9931-96d54f44a691)
 
    - Issues
+
 ![image](https://github.com/user-attachments/assets/c1c19dcc-93f1-411e-b1b5-4a360078c582)
 
 2. **Relatórios de Cobertura de Testes**:
+
 ![image](https://github.com/user-attachments/assets/a698bc08-0cf1-4463-b0a1-6ff71aac6ddd)
 
 ---

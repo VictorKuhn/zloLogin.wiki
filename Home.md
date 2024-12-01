@@ -9,3 +9,4 @@ O ZLO Login é um microserviço de autenticação projetado para atender às nec
 4. [Segurança e Escalabilidade](./Seguranca-e-Escalabilidade)
 5. [Diagramas do Sistema](./Diagramas-do-Sistema)
 6. [Relatório de Qualidade do Código](./Relatorio-de-Qualidade)
+7. [Modelagem C4](./Modelagem-C4)
